@@ -98,7 +98,7 @@ New **templates** do not need a `screenshotPath` — HubSpot shows a live page p
 
 ### Passing a section background through context
 
-`=` assigns a HubL tag argument; `:` separates a key from its value inside a dictionary. In `theme/templates/home.html`, the `include_dnd_partial` argument is `context={ "backgroundColor": "rgba(250, 242, 209, 1)" }`. In `theme/sections/news-cards.html`, the corresponding `dnd_section` argument is `background_color={{ context.backgroundColor || "rgba(0, 0, 0, 0)" }}`.
+`=` assigns a HubL tag argument; `:` separates a key from its value inside a dictionary. For example, pass `context={ "backgroundColor": "rgba(250, 242, 209, 1)" }` as an `include_dnd_partial` argument, then use `background_color={{ context.backgroundColor || "rgba(0, 0, 0, 0)" }}` on the included section's `dnd_section` tag.
 
 For this dynamic background, use `{{ ... }}` **without outer quotes**. The bare `background_color=context.backgroundColor || ...` form did not apply the override on a fresh HubSpot page. Omitting the context key gives the section a transparent fallback. Literal tag arguments such as `background_color="#FAF2D1"` do not need interpolation.
 
