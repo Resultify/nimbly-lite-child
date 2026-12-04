@@ -96,6 +96,12 @@ Patterns from real client polish:
 
 New **templates** do not need a `screenshotPath` — HubSpot shows a live page preview. Existing template preview images can stay; don’t strip them just to “clean up.”
 
+### Passing a section background through context
+
+`=` assigns a HubL tag argument; `:` separates a key from its value inside a dictionary. In `theme/templates/home.html`, the `include_dnd_partial` argument is `context={ "backgroundColor": "rgba(250, 242, 209, 1)" }`. In `theme/sections/news-cards.html`, the corresponding `dnd_section` argument is `background_color={{ context.backgroundColor || "rgba(0, 0, 0, 0)" }}`.
+
+For this dynamic background, use `{{ ... }}` **without outer quotes**. The bare `background_color=context.backgroundColor || ...` form did not apply the override on a fresh HubSpot page. Omitting the context key gives the section a transparent fallback. Literal tag arguments such as `background_color="#FAF2D1"` do not need interpolation.
+
 ## Modules
 
 - Typical files: `meta.json`, `module.html`, `module.css`, `module.js`, `_locales/`, plus `fields.json` and/or `fields.js`.
