@@ -154,7 +154,7 @@
         {%- endif -%}
 
         <div class="iso-item {{data_filter_classes.class}}">
-          {{unicard_macro(item, module.style.card_style_group)}}
+          {{unicard_macro(item, module.style.card_style_group, name ~ '-card-' ~ loop.index)}}
         </div>
         {%- set data_filter_classes = {class:""} -%}
 
