@@ -68,6 +68,26 @@
           }
         })
 
+        // Accordion open/close (and late-loading embeds) change card height —
+        // reflow masonry so items below do not overlap.
+        let layoutScheduled = false
+        function scheduleIsoLayout () {
+          if (layoutScheduled) return
+          layoutScheduled = true
+          window.requestAnimationFrame(function () {
+            layoutScheduled = false
+            iso.layout()
+          })
+        }
+        if (window.ResizeObserver) {
+          const resizeObserver = new ResizeObserver(scheduleIsoLayout)
+          cardModuleItems.querySelectorAll('.iso-item').forEach(function (item) {
+            resizeObserver.observe(item)
+          })
+        } else {
+          cardModuleItems.addEventListener('toggle', scheduleIsoLayout, true)
+        }
+
         const filterBtns = cardModule.querySelector('.real-button-group')
 
         // filter items on button click
