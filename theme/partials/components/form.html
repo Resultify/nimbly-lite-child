@@ -4,7 +4,7 @@
   isAvailableForNewContent: false
 -->
 {% import '../utils/hash.html' %}
-  {%- macro form_macro(data) -%}
+  {%- macro form_macro(data, form_instance_key) -%}
     {%- if data.form.form_id -%}
       {# common styles for form macro #}
       {% require_css %}
@@ -65,11 +65,18 @@
             {{data.form_heading_text}}
           </{{data.form_heading_tag}}>
         {%- endif -%}
+        {%- if form_instance_key -%}
         {% form
-          form_key='{{ name }}',
+          form_key='{{ form_instance_key }}',
           form_to_use='{{ data.form.form_id }}',
           no_title=true
         %}
+        {%- else -%}
+        {% form
+          form_to_use='{{ data.form.form_id }}',
+          no_title=true
+        %}
+        {%- endif -%}
       </div>
     {%- endif -%}
   {%- endmacro -%}

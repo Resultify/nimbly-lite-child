@@ -86,7 +86,7 @@
 
   <div class="unicard-group" style="--col: {{module.style.grid_layout.columns}}; gap:{{module.style.grid_layout.gap ~ 'px'}};">
     {% for item in module.card_group %}
-      {{unicard_macro(item, module.style.card_style_group)}}
+      {{unicard_macro(item, module.style.card_style_group, name ~ '-card-' ~ loop.index)}}
     {% endfor %}
   </div>
 {% endif %}

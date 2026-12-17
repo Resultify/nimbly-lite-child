@@ -216,7 +216,7 @@
         <div class="splide__list">
           {% for item in module.card_group %}
             <div class="splide__slide">
-              {{unicard_macro(item, module.style.card_style_group)}}
+              {{unicard_macro(item, module.style.card_style_group, name ~ '-slide-' ~ loop.index)}}
             </div>
           {% endfor %}
         </div>

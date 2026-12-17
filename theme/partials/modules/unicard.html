@@ -4,7 +4,7 @@
   isAvailableForNewContent: false
 -->
 {% import '../../css/macros.css' %}
-{%- macro unicard_macro(data, style) -%}
+{%- macro unicard_macro(data, style, instance_key) -%}
 
   {% import '../components/media-group.html' %}
   {% import '../components/category-group.html' %}
@@ -229,7 +229,11 @@
           {{meeting_macro(data)}}
 
         {% elif component == 'form' %}
-          {{form_macro(data.form_group)}}
+          {%- if instance_key and data.form_group.form.form_id -%}
+            {{form_macro(data.form_group, instance_key ~ '-' ~ data.form_group.form.form_id)}}
+          {%- else -%}
+            {{form_macro(data.form_group)}}
+          {%- endif -%}
 
         {% elif component == 'separator' %}
           </div>

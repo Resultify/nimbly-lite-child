@@ -40,3 +40,19 @@
   gap: var(--scope-content-gap);
 }
 
+/* When whole_area_link is on, heading/button get .stretched-link (see unicard.html).
+   That overlay uses z-index: 1 (theme/css/base/stretched-link.css). Keep nested
+   interactive components above it so accordion/forms/embeds stay clickable. */
+.unicard :is(
+  .accordion-group,
+  details,
+  summary,
+  .form-wrp,
+  iframe,
+  video,
+  .hs-video-widget
+) {
+  position: relative;
+  z-index: 2;
+}
+

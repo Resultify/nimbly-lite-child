@@ -165,9 +165,9 @@
 <div class="unicard-left-right">
   {%- for card in module.card_group -%}
     {%- if loop.index == 1 -%}
-      {{unicard_macro(card, module.style.card_style_group1)}}
+      {{unicard_macro(card, module.style.card_style_group1, name ~ '-card-1')}}
     {%- elif loop.index == 2 -%}
-      {{unicard_macro(card, module.style.card_style_group2)}}
+      {{unicard_macro(card, module.style.card_style_group2, name ~ '-card-2')}}
     {%- endif -%}
   {%- endfor -%}
 </div>
