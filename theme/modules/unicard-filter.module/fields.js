@@ -37,7 +37,7 @@ init(
     },
     unicardFields({
       enabledByDefault: ['media', 'categories', 'main_heading', 'richtext'],
-      choices: ['media', 'main_heading', 'sub_heading', 'richtext', 'custom_text', 'list', 'separator', 'buttons', 'additional_images', 'categories']
+      choices: ['media', 'main_heading', 'sub_heading', 'richtext', 'custom_text', 'list', 'accordion', 'separator', 'buttons', 'additional_images', 'categories', 'meeting', 'form']
     }, 'card_group.', {
         showCardStyle: true,
         default: {

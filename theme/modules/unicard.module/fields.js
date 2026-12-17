@@ -11,7 +11,7 @@ import { globalDefault } from '../unicard-global-default.js'
 init(
   unicardFields({
     enabledByDefault: ['media', 'main_heading', 'richtext'],
-    choices: ['media', 'main_heading', 'sub_heading', 'richtext', 'custom_text', 'list', 'separator', 'buttons', 'additional_images']
+    choices: ['media', 'main_heading', 'sub_heading', 'richtext', 'custom_text', 'list', 'accordion', 'separator', 'buttons', 'additional_images', 'meeting', 'form']
   },
   '',
   {
