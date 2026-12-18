@@ -38,7 +38,7 @@ const icon = (parent = '', opt) => {
         type: opt?.default?.icon?.type ?? null,
         unicode: opt?.default?.icon?.unicode ?? null
       },
-      set: 'fontawesome-6.4.2',
+      icon_set: 'fontawesome-6.4.2',
       visibility: {
         controlling_field_path: `${parent}icon_type`,
         operator: 'EQUAL',

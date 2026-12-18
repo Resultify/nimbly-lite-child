@@ -86,7 +86,7 @@
     "BLOG_POST"
   ],
   "master_language": "en",
-  "icon": "fontawesome-5.14.0:File",
+  "icon": "fontawesome-6.4.2:File",
   "host_template_types": [
     "PAGE",
     "BLOG_LISTING",

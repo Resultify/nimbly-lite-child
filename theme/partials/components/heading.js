@@ -155,7 +155,7 @@ const heading = (parent = '', opt) => {
       }
     }),
     fi.icon('Icon', 'heading_icon', {
-      set: 'fontawesome-6.4.2',
+      icon_set: 'fontawesome-6.4.2',
       visibility_rules: 'ADVANCED',
       advanced_visibility: {
         boolean_operator: 'AND',

@@ -45,7 +45,7 @@ const listGroup = (parent = '') => {
           }
         }),
         fi.icon('Icon', 'list_item_icon', {
-          set: 'fontawesome-6.4.2',
+          icon_set: 'fontawesome-6.4.2',
           visibility_rules: 'ADVANCED',
           advanced_visibility: {
             boolean_operator: 'AND',
