@@ -86,7 +86,7 @@
       "display": module.heading.display, "heading_tag": module.heading.heading_tag, "text": product.name,
       "link": {"link": { "url": { "href": product_functions_macro.render_product_url(product), "type":"EXTERNAL" }, "open_in_new_tab": false, "rel": "" }, "accessible_link": true },
       "icon":{
-        "icon": { "name": "", "unicode": "", "type": "REGULAR", "icon_set": "fontawesome-5.14.0" },
+        "icon": { "name": "", "unicode": "", "type": "REGULAR", "icon_set": "fontawesome-6.4.2" },
         "icon_position": "left", "accessibility_options": { "purpose": "decorative" }
       }
     }%}
@@ -104,7 +104,7 @@
       "text": module.button.text, "accessible_link_label": "Product information: {{product.name}}", "accessible_link": true,
       "link": {"url": { "href": url, "type":"EXTERNAL" }, "open_in_new_tab": false, "rel": "" },
       "icon":{
-        "icon": { "name": "", "unicode": "", "type": "REGULAR", "icon_set": "fontawesome-5.14.0" },
+        "icon": { "name": "", "unicode": "", "type": "REGULAR", "icon_set": "fontawesome-6.4.2" },
         "icon_position": "left", "accessibility_options": { "purpose": "decorative" }
       }
     }%}{{button_macros.render_btn_tmpl(button_data, module.style.button, module)}}
@@ -156,7 +156,7 @@
       <span class="productlist-module__pagination-link productlist-module__pagination-link--first-page">
         {% set offsetParam = "offset=0" %}
         {% set first_page_url = content.absolute_url ~ '?' ~ query_param_list|union([offsetParam])|join('&') %}
-        {% set first_page_link = pagination_link(first_page_url, settings.paginationFirstLabel, 'Angle Double Left', 'f100', 'left')|fromjson %}
+        {% set first_page_link = pagination_link(first_page_url, settings.paginationFirstLabel, 'angles-left', 'f100', 'left')|fromjson %}
         {{link_macros.render_link_tmpl(first_page_link, module.style.link, module)}}
       </span>
     {% endif %}
@@ -227,7 +227,7 @@
       <span class="productlist-module__pagination-link productlist-module__pagination-link--last-page">
         {% set offsetParam = "offset=" + ((number_of_pages * limit) - limit) %}
         {% set last_page_url = content.absolute_url ~ '?' ~ query_param_list|union([offsetParam])|join('&') %}
-        {% set last_page_link = pagination_link(last_page_url, settings.paginationLastLabel, 'Angle Double Right', 'f101', 'right')|fromjson %}
+        {% set last_page_link = pagination_link(last_page_url, settings.paginationLastLabel, 'angles-right', 'f101', 'right')|fromjson %}
         {{link_macros.render_link_tmpl(last_page_link, module.style.link, module)}}
       </span>
     {% endif %}
@@ -259,7 +259,7 @@
     "text":"{{text}}","accessible_link":true,
     "link":{"url":{"href":"{{url}}","type":"EXTERNAL"},"open_in_new_tab":false,"rel":""},
     "icon":{
-      "icon":{"name":"{{icon_name}}","unicode":"{{icon_unicode}}","type":"SOLID","icon_set":"fontawesome-5.14.0"},
+      "icon":{"name":"{{icon_name}}","unicode":"{{icon_unicode}}","type":"SOLID","icon_set":"fontawesome-6.4.2"},
       "icon_position":"{{icon_position}}"
     }
   }

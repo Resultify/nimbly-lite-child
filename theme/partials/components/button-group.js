@@ -270,6 +270,7 @@ const buttonGroup = (parent = '', opt) => {
         ]
       }),
       fi.icon('Icon', 'button_icon', {
+        icon_set: 'fontawesome-6.4.2',
         visibility_rules: 'ADVANCED',
         advanced_visibility: {
           boolean_operator: 'AND',

@@ -128,7 +128,7 @@ export const card2 = {
   media_type: "full_width_image",
   module_components: [ "media", "custom_text", "main_heading", "categories" ],
   whole_area_link: true,
-  category_group: [ categoryList[0][1] ],
+  category_group: [ categoryList[1][0] ],
 }
 
 export const card3 = {
@@ -230,7 +230,7 @@ export const card3 = {
   media_type: "full_width_image",
   module_components: [ "separator", "main_heading", "richtext", "buttons", "categories" ],
   whole_area_link: false,
-  category_group: [ categoryList[0][2] ],
+  category_group: [ categoryList[2][0] ],
   card_style: {
     background_size: "cover",
     background_alignment: "MIDDLE_CENTER",

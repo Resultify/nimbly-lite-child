@@ -34,7 +34,9 @@ init(
     },
     unicardFields({
       enabledByDefault: ['main_heading'],
-      choices: ['media', 'main_heading', 'sub_heading', 'richtext', 'custom_text', 'list', 'accordion', 'separator', 'buttons', 'additional_images']
+      // Keep meeting/form in choices for backward compatibility with pages that
+      // already selected them; prefer not to use forms inside a carousel UX-wise.
+      choices: ['media', 'main_heading', 'sub_heading', 'richtext', 'custom_text', 'list', 'accordion', 'separator', 'buttons', 'additional_images', 'meeting', 'form']
     }, 'card_group.', {
       showCardStyle: true,
       default: {

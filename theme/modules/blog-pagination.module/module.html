@@ -49,7 +49,7 @@
     "text":"{{text}}","accessible_link":true,
     "link":{"url":{"href":"{{url}}","type":"EXTERNAL"},"open_in_new_tab":false,"rel":""},
     "icon":{
-      "icon":{"name":"{{icon_name}}","unicode":"{{icon_unicode}}","type":"SOLID","icon_set":"fontawesome-5.14.0"},
+      "icon":{"name":"{{icon_name}}","unicode":"{{icon_unicode}}","type":"SOLID","icon_set":"fontawesome-6.4.2"},
       "icon_position":"{{icon_position}}"
     }
   }
@@ -85,7 +85,7 @@
             {% else %}
               {% set first_page_url = '#' %}
             {% endif %}
-            {% set first_page_link = pagination_link(first_page_url, module.first_label, 'Angle Double Left', 'f100', 'left')|fromjson %}
+            {% set first_page_link = pagination_link(first_page_url, module.first_label, 'angles-left', 'f100', 'left')|fromjson %}
             {{link_macros.render_link_tmpl(first_page_link, module.style.link, module)}}
           </span>
         {% endif %}
@@ -146,7 +146,7 @@
             {% else %}
               {% set last_page_url = '#' %}
             {% endif %}
-            {% set last_page_link = pagination_link(last_page_url, module.last_label, 'Angle Double Right', 'f101', 'right')|fromjson %}
+            {% set last_page_link = pagination_link(last_page_url, module.last_label, 'angles-right', 'f101', 'right')|fromjson %}
             {{link_macros.render_link_tmpl(last_page_link, module.style.link, module)}}
           </span>
         {% endif %}
